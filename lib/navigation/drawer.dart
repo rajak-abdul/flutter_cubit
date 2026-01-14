@@ -7,6 +7,7 @@ import 'package:flutter_cubit_crud/models/profile_state.dart';
 import 'package:flutter_cubit_crud/navigation/bottom_nav_page.dart';
 import 'package:flutter_cubit_crud/themes/theme_cubit.dart';
 import 'package:flutter_cubit_crud/ui/home_page.dart';
+import 'package:flutter_cubit_crud/ui/login_page.dart';
 import 'package:flutter_cubit_crud/ui/profile_page.dart';
 
 class HomeDrawer extends StatelessWidget {
@@ -95,7 +96,10 @@ class HomeDrawer extends StatelessWidget {
                 color: cs.onSurface.withValues(alpha: 0.7),
               ),
               title: Text('Login', style: TextStyle(color: cs.onSurface)),
-              onTap: () => Navigator.pop(context),
+              onTap: () {
+                 Navigator.pop(context);
+                 MaterialPageRoute(builder: (_) =>  LoginPage());
+                 }
             ),
 
             divider(context),
